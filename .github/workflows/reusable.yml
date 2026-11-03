@@ -1,0 +1,11 @@
+name: Simple Reusable Workflow
+
+on:
+  workflow_call:
+
+jobs:
+  greet:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print
+        run: echo "Called successfully"
