@@ -24,6 +24,6 @@ jobs:
     steps:
       - name: Guarded tagged action
         if: inputs.run_guarded
-        uses: sshedge71/test-allowlist-action-src2-1796737202@a846bbe671bfc153134ccf69bebfc4d695383f41
+        uses: sshedge71/test-allowlist-action-src2-1796737202@53f5af6f6e08df1a220ce01c2c54685b3c083b75
       - name: Confirm the leaf ran
         run: echo 'Reached reusable step control'
